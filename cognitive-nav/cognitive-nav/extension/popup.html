@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cognitive Navigation</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Cognitive Navigation</h1>
+      <p class="subtitle">Tell us what you want to do.</p>
+    </header>
+    
+    <main>
+      <div id="initial-view">
+        <label for="task-input">What do you want to find or do?</label>
+        <div class="input-wrapper">
+          <textarea id="task-input" placeholder="e.g. Find the admission application form..." rows="2"></textarea>
+          <button id="mic-btn" class="icon-btn" title="Speak your goal">🎙️</button>
+        </div>
+        
+        <button id="start-btn" class="primary-btn">Guide Me</button>
+      </div>
+      
+      <div id="active-view" class="hidden">
+        <div class="status-indicator">
+          <div class="pulse"></div>
+          <span>Navigation Mode Active</span>
+        </div>
+        <p id="current-task-display" class="task-text"></p>
+        <button id="stop-btn" class="secondary-btn">Exit Navigation Mode</button>
+      </div>
+    </main>
+    
+    <footer>
+      <button id="settings-btn" class="text-btn">Settings</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
